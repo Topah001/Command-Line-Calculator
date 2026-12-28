@@ -39,7 +39,7 @@ def main() -> None:
             print(error)
             continue
 
-        print(f"Result: {result:g}")
+        print(f"Result: {result:.15g}")
 
 
 if __name__ == "__main__":
